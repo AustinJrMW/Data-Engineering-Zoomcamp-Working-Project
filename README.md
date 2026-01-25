@@ -6,7 +6,12 @@ I'm actively building my skills in data engineering through hands-on projects an
 
 ## Recent Work Breakdown
 
-### Latest Commit: Create data pipelines for NYC data (`a7c8af0`)
+### Latest Commit: Enhance data ingestion script with Click options and add Dockerfile for containerization (`334e44a`)
+- **What I did:** Improved the data ingestion script by adding Click-based command-line options for better usability and flexibility, and created a Dockerfile to containerize the application for easy deployment.
+- **Skills Demonstrated:** Python CLI development with Click, script enhancement for user interaction, Dockerfile creation for containerization, and application packaging.
+- **Impact:** Made the data ingestion process more robust and deployable, enhancing automation and reproducibility in data engineering workflows.
+
+### Create data pipelines for NYC data (`a7c8af0`)
 - **What I did:** Developed comprehensive data pipelines to ingest and process NYC taxi data, integrating multiple components for efficient data flow.
 - **Skills Demonstrated:** Data pipeline architecture, ETL processes, Python scripting for data manipulation, and handling large datasets.
 - **Impact:** Strengthened my ability to build scalable data ingestion systems, a core competency in data engineering.
