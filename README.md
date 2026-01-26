@@ -1,5 +1,22 @@
 # Data-Engineering-Zoomcamp-Working-Project
 
+![Data Engineering](https://img.shields.io/badge/Data%20Engineering-In%20Progress-blue)
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-Enabled-2496ED?logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-336791?logo=postgresql&logoColor=white)
+![Parquet](https://img.shields.io/badge/Parquet-Columnar%20Storage-4B8BBE)
+![Git](https://img.shields.io/badge/Git-Version%20Control-F05032?logo=git&logoColor=white)
+![Learning](https://img.shields.io/badge/Status-Active%20Learning-success)
+![Zoomcamp](https://img.shields.io/badge/DataTalksClub-Zoomcamp-orange)
+
+---
+
+### 🧰 Tech Stack]
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebooks-F37626?logo=jupyter&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-Infrastructure%20as%20Code-7B42BC?logo=terraform&logoColor=white)
+![CMD](https://img.shields.io/badge/Command%20Line-CMD%20%7C%20Bash-black)
+
+
 🚀 Advancing My Data Engineering Journey with the Data Engineering Zoomcamp by @DataTalksClub!
 
 I'm actively building my skills in data engineering through hands-on projects and practical implementations. Here's a breakdown of my recent progress, commit by commit, focusing on the tools and techniques I've mastered:
