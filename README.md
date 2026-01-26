@@ -23,7 +23,37 @@ I'm actively building my skills in data engineering through hands-on projects an
 
 ## Recent Work Breakdown
 
-### Latest Commit: Enhance data ingestion script with Click options and add Dockerfile for containerization (`334e44a`)
+### Latest Commit: Merge branch 'main' of https://github.com/AustinJrMW/Data-Engineering-Zoomcamp-Working-Project (`c40db78`)
+- **What I did:** Merged the latest changes from the remote repository to synchronize the local branch with upstream updates.
+- **Skills Demonstrated:** Git branching and merging, repository synchronization, and collaborative development practices.
+- **Impact:** Ensured the project stays up-to-date with remote changes, maintaining consistency in team or personal workflows.
+
+### Attempting the module 1H homework answers (`5293877`)
+- **What I did:** Worked on homework solutions for Module 1H, applying concepts learned in the Zoomcamp to practical problems.
+- **Skills Demonstrated:** Problem-solving in data engineering, application of Docker, PostgreSQL, and pipeline concepts to homework challenges.
+- **Impact:** Reinforced learning through hands-on application, building confidence in implementing data engineering solutions.
+
+### Update tech stack section in README (`2391f3a`)
+- **What I did:** Refined the tech stack section in the README to better reflect the tools and technologies used in the project.
+- **Skills Demonstrated:** Documentation best practices, Markdown formatting, and project presentation.
+- **Impact:** Improved the repository's visibility and professionalism, making it easier for others to understand the project's scope.
+
+### Remove duplicate title from README (`1a46dc6`)
+- **What I did:** Cleaned up the README by removing redundant titles to streamline the documentation.
+- **Skills Demonstrated:** Attention to detail in documentation, version control for content changes.
+- **Impact:** Enhanced readability and maintainability of project documentation.
+
+### Enhance README with tech stack badges and status (`163954d`)
+- **What I did:** Added visual badges and status indicators to the README to showcase project technologies and progress.
+- **Skills Demonstrated:** Use of Shields.io for badges, README enhancement for better presentation.
+- **Impact:** Made the repository more engaging and informative, highlighting active learning and tech stack.
+
+### Updating README (`83bde5c`)
+- **What I did:** Made general updates to the README to improve content and structure.
+- **Skills Demonstrated:** Documentation maintenance, iterative improvement of project descriptions.
+- **Impact:** Kept the repository documentation current and relevant.
+
+### Enhance data ingestion script with Click options and add Dockerfile for containerization (`334e44a`)
 - **What I did:** Improved the data ingestion script by adding Click-based command-line options for better usability and flexibility, and created a Dockerfile to containerize the application for easy deployment.
 - **Skills Demonstrated:** Python CLI development with Click, script enhancement for user interaction, Dockerfile creation for containerization, and application packaging.
 - **Impact:** Made the data ingestion process more robust and deployable, enhancing automation and reproducibility in data engineering workflows.
