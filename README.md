@@ -1,7 +1,5 @@
 # Data-Engineering-Zoomcamp-Working-Project
 
-# Data-Engineering-Zoomcamp-Working-Project
-
 ![Data Engineering](https://img.shields.io/badge/Data%20Engineering-In%20Progress-blue)
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-Enabled-2496ED?logo=docker&logoColor=white)
