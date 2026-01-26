@@ -11,13 +11,10 @@
 
 ---
 
-### 🧰 Tech Stack
-![Python](https://img.shields.io/badge/Python-Pandas%20%7C%20Click-blue?logo=python&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-Containers-2496ED?logo=docker&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Relational%20DB-336791?logo=postgresql&logoColor=white)
-![Parquet](https://img.shields.io/badge/Parquet-Analytics%20Format-4B8BBE)
-![Linux](https://img.shields.io/badge/Linux-CLI%20Workflows-FCC624?logo=linux&logoColor=black)
-![GitHub](https://img.shields.io/badge/GitHub-Version%20Control-181717?logo=github&logoColor=white)
+### 🧰 Tech Stack]
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebooks-F37626?logo=jupyter&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-Infrastructure%20as%20Code-7B42BC?logo=terraform&logoColor=white)
+![CMD](https://img.shields.io/badge/Command%20Line-CMD%20%7C%20Bash-black)
 
 
 🚀 Advancing My Data Engineering Journey with the Data Engineering Zoomcamp by @DataTalksClub!
